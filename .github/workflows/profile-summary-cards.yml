@@ -23,18 +23,3 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           THEME: "github_dark"
-
-      - name: Generate light summary cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          THEME: "default"
-
-      - name: Commit and push generated cards
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update profile summary cards" && git push)
