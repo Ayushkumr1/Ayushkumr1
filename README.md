@@ -13,7 +13,6 @@
 <p>
   <img src="https://img.shields.io/badge/Dublin%2C%20Ireland-0D1117?style=flat-square&logo=googlemaps&logoColor=58A6FF" alt="Location: Dublin, Ireland" />
   <img src="https://img.shields.io/badge/Focus-Data%20%26%20ML-238636?style=flat-square" alt="Focus: Data & ML" />
-  <img src="https://komarev.com/ghpvc/?username=Ayushkumr1&style=flat-square&color=58A6FF&label=views" alt="Profile views" />
 </p>
 
 </div>
@@ -51,26 +50,28 @@ focus:
 
 ### Tech Stack
 
-<div align="center">
+**Data, ML & Deep Learning**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,tensorflow,sklearn,anaconda,js,html,css,git,github,vscode&theme=dark&perline=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,tensorflow,sklearn,anaconda,js,html,css,git,github,vscode&theme=light&perline=10" />
-  <img src="https://skillicons.dev/icons?i=py,tensorflow,sklearn,anaconda,js,html,css,git,github,vscode&theme=dark&perline=10" alt="Core skills" />
-</picture>
-
-<br /><br />
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)
 ![NLTK](https://img.shields.io/badge/NLTK-154360?style=flat-square)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-</div>
+**Web & Tooling**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
@@ -78,14 +79,14 @@ focus:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Ayushkumr1&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Ayushkumr1&show_icons=true&hide_border=true&rank_icon=github&theme=default" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayushkumr1&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" alt="Ayush Kumar GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/3-stats.svg" />
+    <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Ayush Kumar GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushkumr1&layout=compact&langs_count=8&hide_border=true&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushkumr1&layout=compact&langs_count=8&hide_border=true&theme=default" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushkumr1&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="Ayush Kumar Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/1-repos-per-language.svg" />
+    <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Ayush Kumar Repos per Language" />
   </picture>
 </div>
 
