@@ -13,7 +13,14 @@
 <p>
   <img src="https://img.shields.io/badge/Dublin%2C%20Ireland-0D1117?style=flat-square&logo=googlemaps&logoColor=58A6FF" alt="Location: Dublin, Ireland" />
   <img src="https://img.shields.io/badge/Focus-Data%20%26%20ML-238636?style=flat-square" alt="Focus: Data & ML" />
-  <a href="https://github.com/Ayushkumr1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Ayushkumr1-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub: Ayushkumr1" /></a>
+</p>
+
+<p>
+  <a href="https://ayushkumr1.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ayushkumr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/ayushkumr"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://norma.ncirl.ie/id/eprint/7556"><img src="https://img.shields.io/badge/Published%20Research-NORMA-6E40C9?style=flat-square&logo=googlescholar&logoColor=white" alt="Published Research" /></a>
+  <a href="mailto:Ayush.kumr@icloud.com"><img src="https://img.shields.io/badge/Email-Ayush.kumr%40icloud.com-EA4335?style=flat-square&logo=icloud&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -42,7 +49,7 @@ highlights:
 | **[Ship-detection](https://github.com/Ayushkumr1/Ship-detection)** | `ShipsNet` (`4,000` RGB `80×80` images, 3:1 imbalance) | ResNet Transfer Learning + sliding-window NMS | **`98.1%` Test Acc** (`0.0419` val loss; custom CNN: `96.6%`) |
 | **[Twitter-US-Airline-Sentiment](https://github.com/Ayushkumr1/Twitter-US-Airline-Sentiment)** | U.S. Airline Tweets (binary sentiment) | NLTK + TF-IDF + Random Forest | **`88.15%` Acc · `64.89%` F1** (XGBoost: `86.76%` acc / `80.47%` prec) |
 | **[Rainchecker-AUS-](https://github.com/Ayushkumr1/Rainchecker-AUS-)** | `weatherAUS` (`145,460` rows, `23` features) | XGBoost Random Forest (Z-score outlier removal) | **`85.55%` Acc · `59.24%` F1** (XGB DT: `85.42%` · RF: `84.99%`) |
-| **[Banking-data-analysis](https://github.com/Ayushkumr1/Banking-data-analysis)** | Portuguese Bank Marketing (`50,674` `SMOTETomek` rows) | `LogisticRegression` + `GridSearchCV` (`f1_macro`) | **`80.37%` Acc · `0.80` Macro F1** (`10,135` test records) |
+| **[Banking-data-analysis](https://github.com/Ayushkumr1/Banking-data-analysis)** | Portuguese Bank Marketing (`32,950` → `50,674` `SMOTETomek`) | `RandomForest` + `RandomizedSearchCV` (`LogisticReg`: `80.37%`) | **`90.67%` Acc · `0.90` Macro F1** (`0.91` weighted F1) |
 | **[Route-Optimization](https://github.com/Ayushkumr1/Route-Optimization)** | Multi-scenario delivery sim (`50–100` customers) | `A*`, Floyd-Warshall & Iterative Integer Programming | **`~80%` delivered ≤ 3 days** (`2,189 m` shortest path · `29,814 m` avg tour) |
 | **[Risk Analytics in Financial Services](https://github.com/Ayushkumr1/-Risk-Analytics-In-Financial-Services-)** | `307,511` loans + `1.67M` prior applications | Distribution-aware Mean / Median / Mode imputation | **`1.6M` borrower rows retained** · Type I / II default drivers |
 | **[Thesis-project](https://github.com/Ayushkumr1/Thesis-project)** | Pediatric Chest X-Rays (`5,863` images, `180×180`) | `ResNet50`, `EfficientNetB0`, `VGG16`, `InceptionV3`, `DenseNet121` | **12 benchmark runs** (batch sizes `4/8/16/32`, ± augmentation) |
